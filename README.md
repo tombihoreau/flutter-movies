@@ -1,6 +1,10 @@
 # movies
 
-A new Flutter project.
+Movie flutter project.
+
+Branche main : version simple avec setState, les favoris sont gérés directement dans la page.
+
+Branche version2 : version avec Provider, la gestion des films et favoris est centralisée dans un provider.
 
 ## Getting Started
 
